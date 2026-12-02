@@ -189,6 +189,6 @@ Los proyectos incluyen ejemplos de configuración y documentación de laboratori
 
 📍 Getafe, Madrid, España
 
-💼 [LinkedIn](https://www.linkedin.com/)
 
+💼 [LinkedIn](https://www.linkedin.com/in/erick-conesa-p%C3%A9rez-564794b9/)
 📂 [GitHub](https://github.com/erickconesa)
