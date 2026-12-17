@@ -1,194 +1,237 @@
+# 👋 Hola, soy Erick Conesa Pérez
 
-# Hola, soy Erick Conesa Pérez 👋
+### 🖥️ Administración de Sistemas | Infraestructura IT | Redes y Ciberseguridad
 
-### Administración de Sistemas Linux | Infraestructura IT | Redes y Ciberseguridad
+Soy estudiante de **2.º de Administración de Sistemas Informáticos en Red (ASIR)**, con especial interés en la administración de servidores, infraestructuras informáticas, virtualización, redes y ciberseguridad.
 
-Soy estudiante de **2.º de Administración de Sistemas Informáticos en Red (ASIR)**, con especial interés en la administración de servidores, infraestructuras informáticas, virtualización, redes y seguridad.
+Desarrollo proyectos y laboratorios técnicos en entornos virtualizados, trabajando con tecnologías como **Linux, Windows Server, Docker, Nginx, PostgreSQL, Redis, MongoDB, Next.js y Node.js**.
 
-Actualmente desarrollo proyectos y laboratorios técnicos basados en escenarios prácticos de infraestructura, trabajando con tecnologías como **Linux, Windows Server, Docker, Nginx, PostgreSQL, Redis, MongoDB, Next.js y Node.js**.
+Me interesa especialmente comprender cómo funcionan las infraestructuras, identificar problemas, implementar soluciones y comprobar técnicamente que los sistemas funcionan de forma correcta y segura.
 
-Me gusta documentar no solo las configuraciones realizadas, sino también las **pruebas de validación, incidencias detectadas, soluciones aplicadas y resultados obtenidos**.
-
-🎯 **Objetivo profesional:** Incorporarme al sector IT en un puesto de Administrador de Sistemas Junior, Técnico de Sistemas, Soporte IT o Infraestructura, donde pueda seguir desarrollando mis conocimientos y aportar las competencias adquiridas durante mi formación.
+🎯 **Objetivo profesional:** Incorporarme al sector IT como Administrador de Sistemas Junior, Técnico de Sistemas o Técnico de Infraestructura, aportando mis conocimientos y continuando mi desarrollo profesional.
 
 ---
 
 ## 🛠️ Competencias técnicas
 
-**Sistemas operativos**
-- Administración de Linux y Windows
-- Ubuntu Server y Alpine Linux
-- Gestión de usuarios, permisos y servicios
-- Mantenimiento y seguridad de sistemas
-- Gestión de servicios y temporizadores mediante systemd
+| Área | Tecnologías y conocimientos |
+|---|---|
+| 🖥️ Sistemas operativos | Linux, Ubuntu Server, Alpine Linux, Windows Server |
+| 🐳 Virtualización | Hyper-V, VMware Workstation, Docker, Docker Compose |
+| 🌐 Redes | TCP/IP, DNS, SSH, segmentación de redes, aislamiento |
+| 🔐 Seguridad | Hardening Linux, UFW, nftables, TLS, HTTPS, CSP |
+| 🗄️ Bases de datos | PostgreSQL, Redis, MongoDB, SQL |
+| ⚙️ Backend | Next.js, Node.js, APIs, npm |
+| 🤖 Automatización | Bash, PowerShell, Python, systemd |
+| 📊 Administración | Monitorización, diagnóstico, logs, optimización y validación |
 
-**Virtualización y contenedores**
-- Hyper-V y VMware Workstation
-- Docker y Docker Compose
-- Construcción de imágenes Docker multi-stage
-- Optimización de imágenes y entornos de ejecución
-- Redes privadas, aislamiento y persistencia
-- Control de recursos y ejecución sin privilegios root
-- Despliegue y supervisión de servicios
+### Conocimientos destacados
 
-**Redes y seguridad**
-- SSH y autenticación mediante claves Ed25519
-- Hardening de sistemas Linux
-- Firewall mediante UFW y nftables
-- Segmentación de redes y prevención de accesos laterales
-- Nginx, proxy inverso y HTTPS
-- Gestión de certificados y autoridades certificadoras privadas
-- TLS 1.3 y verificación de identidad del servidor
-- Content Security Policy (CSP)
-- Autenticación, permisos y principio de mínimo privilegio
-
-**Bases de datos**
-- PostgreSQL: administración, seguridad y optimización
-- Conectividad cifrada con PostgreSQL mediante TLS
-- Redis: caché, sesiones, persistencia y colas
-- MongoDB: almacenamiento documental y control de acceso
-- Análisis de rendimiento SQL
-- Auditoría de accesos
-
-**Entornos de ejecución y backend**
-- Next.js y Node.js
-- Despliegue de aplicaciones mediante Docker
-- Compilación y distribución standalone
-- Gestión de dependencias con npm
-- Monitorización mediante endpoints API
-- Integración de aplicaciones con bases de datos
-
-**Automatización y diagnóstico**
-- Bash, PowerShell y Python
-- Automatización de tareas administrativas
-- Automatización de reglas de seguridad mediante systemd
-- Revisión de logs
-- Diagnóstico y resolución de incidencias
-- Documentación y validación técnica
+- Administración de usuarios, permisos y servicios en Linux.
+- Gestión de servicios y temporizadores mediante systemd.
+- Construcción y optimización de imágenes Docker multi-stage.
+- Configuración de redes privadas y persistencia de contenedores.
+- Administración de bases de datos y control de accesos.
+- Configuración de proxy inverso y comunicaciones HTTPS.
+- Autenticación SSH mediante claves Ed25519.
+- Aplicación del principio de mínimo privilegio.
+- Diagnóstico de incidencias y automatización de tareas administrativas.
 
 ---
 
 ## 🔬 Laboratorio de infraestructura
 
-Dispongo de un laboratorio virtualizado propio donde practico la instalación, configuración, administración y securización de sistemas informáticos.
+Dispongo de un laboratorio virtualizado propio donde desarrollo prácticas de instalación, configuración, administración y securización de sistemas informáticos.
 
-Los proyectos incluyen documentación técnica, ejemplos de configuración y evidencias de las pruebas realizadas.
+Trabajo con escenarios técnicos que permiten estudiar el comportamiento de los servicios, experimentar con diferentes configuraciones y validar las soluciones implementadas.
 
 Mi metodología de trabajo se basa en:
 
-1. Analizar los requisitos y el entorno.
-2. Preparar y desplegar los servicios.
-3. Aplicar medidas de seguridad y configuración.
-4. Realizar pruebas funcionales y técnicas.
-5. Identificar y resolver incidencias.
-6. Documentar los resultados y las limitaciones.
+1. Analizar los requisitos técnicos.
+2. Diseñar y preparar el entorno.
+3. Implementar los servicios y configuraciones.
+4. Aplicar medidas de seguridad.
+5. Ejecutar pruebas funcionales y técnicas.
+6. Resolver incidencias y documentar los resultados.
 
 ---
 
-## 🚀 Proyectos destacados
+# 🚀 Proyectos y laboratorios técnicos
 
-### 🔐 [Ubuntu Server Hardening Lab](https://github.com/erickconesa/ubuntu-server-hardening-lab)
+Actualmente mantengo **nueve proyectos técnicos** centrados en administración de sistemas, infraestructura, bases de datos, seguridad y despliegue de servicios.
 
-**Linux | SSH | Hardening | Seguridad**
+Los repositorios se mantienen privados para proteger el código, las configuraciones y los materiales internos de los laboratorios. Sus descripciones públicas permiten conocer los objetivos y las tecnologías trabajadas sin exponer información sensible.
 
-Administración y securización de un servidor Ubuntu Server en un entorno virtualizado.
+## 🖥️ 1. Sistemas Linux e infraestructura
 
-- Autenticación SSH mediante claves Ed25519.
-- Restricción del acceso remoto y de los privilegios.
-- Configuración de servicios y actualizaciones de seguridad.
-- Diagnóstico de incidencias relacionadas con SSH y cloud-init.
-- Validación de configuraciones y evidencias técnicas.
+### 🔐 [Ubuntu Server Hardening Lab](https://github.com/erickconesa/ubuntu-server-hardening-lab) 🔒
 
-### 🌐 [Nginx Reverse Proxy & Web Security Lab](https://github.com/erickconesa/nginx-reverse-proxy-security-lab)
+**Linux · Ubuntu Server · SSH · Hardening**
 
-**Nginx | HTTPS | Docker | Seguridad Web**
+Laboratorio dedicado a la administración y securización de servidores Linux.
 
-Configuración y validación de un proxy inverso Nginx con medidas de seguridad HTTP.
-
-- Redirección HTTP a HTTPS.
-- Configuración TLS y cabeceras de seguridad.
-- Limitación de peticiones mediante rate limiting.
+- Configuración de acceso remoto seguro.
+- Administración de usuarios y privilegios.
+- Protección de servicios del sistema.
+- Actualizaciones y mantenimiento de seguridad.
 - Diagnóstico y resolución de incidencias.
-- Scripts de comprobación y evidencias de validación.
 
-### 🗄️ [PostgreSQL Administration, Security & Optimization Lab](https://github.com/erickconesa/postgresql-administration-security-optimization-lab)
+### 🐧 [Ubuntu Network Security, DNS & SSL Lab](https://github.com/erickconesa/ubuntu-network-security-dns-ssl-lab) 🔒
 
-**PostgreSQL 17 | Docker | SQL | Seguridad**
+**Ubuntu Server · Redes · DNS · Firewall · TLS**
 
-Administración y optimización de PostgreSQL en una infraestructura de laboratorio.
+Prácticas de administración y protección de servicios de red.
 
-- Aislamiento del servicio mediante redes Docker privadas.
-- Autenticación SCRAM-SHA-256 y restricciones con pg_hba.conf.
-- Separación de roles y permisos DDL/DML.
-- Ajuste de memoria y concurrencia.
-- Análisis de consultas mediante EXPLAIN ANALYZE.
-- Verificación de persistencia y disponibilidad.
+- Configuración de servicios de red y resolución DNS.
+- Protección del servidor mediante firewall.
+- Implementación de comunicaciones HTTPS.
+- Gestión de certificados digitales.
+- Validación de conectividad y servicios.
 
-### ⚡ [Redis & MongoDB Security and Performance Lab](https://github.com/erickconesa/redis-mongodb-security-performance-lab)
+### 🐳 [Ubuntu Docker Compose Security Lab](https://github.com/erickconesa/ubuntu-docker-compose-security-lab) 🔒
 
-**Redis 7.4 | Percona Server for MongoDB 8.0 | Docker | NoSQL**
+**Linux · Docker Compose · PostgreSQL · Redes**
 
-Implementación y administración de servicios de almacenamiento en memoria y bases de datos documentales.
+Despliegue y administración de servicios mediante contenedores.
 
-- Configuración de caché Redis y políticas LRU.
-- Gestión de sesiones y persistencia.
-- Colas de trabajos asíncronos y recuperación de tareas.
-- Pruebas comparativas de acceso a datos con PostgreSQL.
-- Autenticación y control de permisos RBAC.
-- Auditoría nativa de operaciones autorizadas y denegadas.
+- Orquestación de servicios con Docker Compose.
+- Aislamiento mediante redes privadas.
+- Gestión de almacenamiento persistente.
+- Integración de servicios y aplicaciones.
+- Administración de entornos de ejecución.
 
-### 🐳 [Next.js & Node.js — Secure Backend Deployment Lab](https://github.com/erickconesa/nextjs-nodejs-docker-security-lab)
+---
 
-**Next.js | Node.js | Docker | PostgreSQL | Nginx | nftables | systemd**
+## 🌐 2. Redes y seguridad web
 
-Aprovisionamiento, optimización y securización de un entorno de ejecución backend mediante contenedores Docker, integrado con una infraestructura privada de servicios.
+### 🔀 [Nginx Reverse Proxy & Web Security Lab](https://github.com/erickconesa/nginx-reverse-proxy-security-lab) 🔒
 
-- Construcción de imágenes Docker mediante multi-stage build.
-- Optimización del runtime mediante Alpine Linux y Next.js standalone.
-- Reducción de la imagen Docker de 253,39 MB a 134,11 MB.
-- Ejecución sin privilegios root y limitación de recursos.
-- Comunicación cifrada con PostgreSQL mediante TLS 1.3.
-- Autenticación SCRAM-SHA-256 y verificación de certificados.
-- Despliegue privado mediante Docker Compose.
-- Integración con Nginx, HTTPS y políticas CSP.
-- Prevención de accesos laterales mediante nftables.
-- Automatización de seguridad y recuperación mediante systemd.
-- Monitorización del backend y de la conectividad con PostgreSQL.
+**Nginx · HTTPS · TLS · Seguridad Web**
+
+Configuración y administración de un proxy inverso con medidas de protección web.
+
+- Enrutamiento de peticiones HTTP y HTTPS.
+- Configuración de certificados y comunicaciones cifradas.
+- Implementación de cabeceras de seguridad.
+- Control de peticiones mediante rate limiting.
+- Diagnóstico y validación de servicios web.
+
+---
+
+## 🗄️ 3. Bases de datos y almacenamiento
+
+### 🐘 [PostgreSQL Administration, Security & Optimization Lab](https://github.com/erickconesa/postgresql-administration-security-optimization-lab) 🔒
+
+**PostgreSQL 17 · SQL · Docker · Seguridad**
+
+Administración, securización y optimización de bases de datos relacionales.
+
+- Gestión de usuarios, roles y permisos.
+- Autenticación y control de accesos.
+- Configuración de conexiones cifradas.
+- Optimización de consultas SQL.
+- Análisis de rendimiento y disponibilidad.
+
+### ⚡ [Redis & MongoDB Security and Performance Lab](https://github.com/erickconesa/redis-mongodb-security-performance-lab) 🔒
+
+**Redis 7.4 · MongoDB · Docker · NoSQL**
+
+Laboratorio de almacenamiento en memoria y bases de datos documentales.
+
+- Configuración de sistemas de caché.
+- Gestión de persistencia y sesiones.
+- Implementación de colas de trabajos.
+- Control de acceso y permisos.
+- Pruebas de rendimiento y auditoría.
+
+### ☁️ [S3 MinIO Object Storage Security Lab](https://github.com/erickconesa/s3-minio-object-storage-security-lab) 🔒
+
+**MinIO · S3 · Python · Docker · Seguridad**
+
+Implementación de almacenamiento de objetos compatible con S3.
+
+- Administración de almacenamiento mediante MinIO.
+- Gestión de permisos y políticas de acceso.
+- Aislamiento de servicios mediante redes Docker.
+- Protección de transferencias de archivos.
+- Integración con aplicaciones mediante URLs firmadas.
+
+---
+
+## 🐳 4. Despliegue y automatización
+
+### 🚀 [Next.js & Node.js Secure Backend Deployment Lab](https://github.com/erickconesa/nextjs-nodejs-docker-security-lab) 🔒
+
+**Next.js · Node.js · Docker · PostgreSQL · Nginx**
+
+Despliegue, optimización y securización de aplicaciones backend.
+
+- Construcción de imágenes Docker multi-stage.
+- Optimización de aplicaciones mediante Next.js standalone.
+- Ejecución de servicios con privilegios restringidos.
+- Integración con bases de datos.
+- Comunicaciones cifradas y monitorización.
+- Automatización de servicios y tareas administrativas.
 
 **Resultados técnicos destacados:**
 
 | Indicador | Resultado |
 |---|---:|
 | Reducción del tamaño de imagen | 47,07 % |
-| Tamaño definitivo | 134,11 MB |
+| Tamaño final de imagen | 134,11 MB |
 | Límite de memoria | 256 MiB |
-| Cifrado con PostgreSQL | TLS 1.3 |
+| Comunicación con PostgreSQL | TLS 1.3 |
 | Puertos del backend publicados | 0 |
-| Controles técnicos validados | 2/2 |
-| Evidencias técnicas | 6 |
+
+### 🔄 [CORGON ASIR S09 — CI/CD Blue-Green Deployment](https://github.com/erickconesa/corgon-asir-s09-cicd-pipelines) 🔒
+
+**Bash · Docker Compose · Ubuntu Server · CI/CD**
+
+Proyecto de automatización de despliegues mediante una estrategia Blue/Green.
+
+- Automatización del proceso de despliegue.
+- Validación previa de las versiones candidatas.
+- Comprobaciones de disponibilidad y estado de los servicios.
+- Gestión de promociones entre entornos.
+- Documentación de procedimientos de recuperación.
+- Validación técnica y documentación de resultados.
 
 ---
 
-Los proyectos incluyen ejemplos de configuración y documentación de laboratorio. No se publica código de aplicaciones privadas ni se deben incluir credenciales o claves privadas. Las evidencias gráficas están sujetas a revisión de información sensible.
+## 📊 Resumen del portfolio
+
+| Área | Proyectos |
+|---|---:|
+| Sistemas Linux e infraestructura | 3 |
+| Redes y seguridad web | 1 |
+| Bases de datos y almacenamiento | 3 |
+| Despliegue y automatización | 2 |
+| **Total** | **9** |
+
+🔒 **Privacidad de los proyectos:** Los nueve repositorios son privados. Los enlaces permiten identificar cada proyecto, pero el acceso al código fuente está restringido. No se publican credenciales, claves privadas ni configuraciones internas sensibles.
 
 ---
 
 ## 📚 Actualmente
 
-- Cursando **2.º de ASIR**.
-- Desarrollando prácticas de administración de sistemas e infraestructura.
-- Profundizando en Linux, redes, Docker y seguridad.
-- Ampliando mis conocimientos en despliegue de aplicaciones backend.
-- Trabajando con optimización de contenedores y automatización de infraestructura.
-- Ampliando mi portfolio de proyectos técnicos.
-- Buscando oportunidades profesionales para iniciar mi carrera en administración de sistemas e infraestructura IT.
+- Cursando **2.º de Administración de Sistemas Informáticos en Red (ASIR)**.
+- Desarrollando proyectos prácticos de infraestructura y administración de sistemas.
+- Profundizando en Linux, redes, Docker y ciberseguridad.
+- Ampliando conocimientos en bases de datos y despliegue de aplicaciones.
+- Trabajando con automatización y optimización de servicios.
+- Ampliando continuamente mi portfolio técnico.
+- Buscando oportunidades profesionales en administración de sistemas e infraestructura IT.
 
 ---
 
 ## 📍 Ubicación y contacto
 
-📍 Getafe, Madrid, España
-
+📍 **Getafe, Madrid, España**
 
 💼 [LinkedIn](https://www.linkedin.com/in/erick-conesa-p%C3%A9rez-564794b9/)
+
 📂 [GitHub](https://github.com/erickconesa)
+
+---
+
+⭐ Gracias por visitar mi perfil.
